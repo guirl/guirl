@@ -1,7 +1,7 @@
 ## Hi there 👋 welcome to my Github
 
-- 🔭 I’m currently working at [Build Carolina](@build-carolina)
-- 🌱 I’m currently learning [n8n](n8n.io)
+- 🔭 I’m currently working at @buildcarolina
+- 🌱 I’m currently learning [n8n](https://n8n.io)
 - 👯 I’m looking to collaborate on learning
 - 🤔 I’m looking for help with peace, love, & understanding
 - 💬 Ask me about español
