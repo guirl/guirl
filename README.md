@@ -1,10 +1,9 @@
 ## Hi there 👋 welcome to my Github
 
-- 🔭 I’m currently working at @buildcarolina
-- 🌱 I’m currently learning [n8n](https://n8n.io)
+- 🔭 I’m currently working on contracts. [Contact me](https://www.justthisguy.xyz/hit-me-up#h.1i0vnrtorxfn) if you're looking for someone!
+- 🌱 I’m currently learning [n8n](https://n8n.io) and [Go](https://go.dev/)
 - 👯 I’m looking to collaborate on learning
 - 🤔 I’m looking for help with peace, love, & understanding
 - 💬 Ask me about español
-- 📫 How to reach me: 
 - 😄 Pronouns: he/him
-- ⚡ Fun fact: I speak 3 languages!
+- ⚡ Fun fact: I speak 3.5 languages!
